@@ -57,8 +57,9 @@ The Patch would then look like this:
 }
 ```
 
-Using ´..´ means it will recursively look down the JSON to find an object which has an "Item" field, and inside that field an "ItemId" field equal to 'Ingredient_Fire_Essence'.
-This is instead of writing the full query: "$[?(@.Containers[?(@.Item.ItemId == 'Ingredient_Fire_Essence')])]"
+Using `..` means "Look through this object and EVERYTHING inside it, no matter how deeply nested.". 
+
+So the `_find` query means: "Find any container where, somewhere inside it, there is an item with ID Ingredient_Fire_Essence."
 
 After the Patch is applied, the asset looks like so:
 ```json
