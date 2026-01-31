@@ -61,7 +61,7 @@ Using `..` means "Look through this object and EVERYTHING inside it, no matter h
 
 So the `_find` query means: "Find any container where, somewhere inside it, there is an item with ID Ingredient_Fire_Essence."
 
-After the Patch is applied, the asset looks like so:
+After the Patch is applied, the drop list no longer contains an Ingredient_Fire_Essence drop:
 ```json
 {
   "Container": {
