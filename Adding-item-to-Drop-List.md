@@ -1,3 +1,5 @@
+This Patch adds a small chance to get an Adamantite bar when killing a Skeleton Archer.
+
 ```json
 {
   "BaseAssetPath": "Drops/NPCs/Undead/Drop_Skeleton_Archer",
