@@ -1,1 +1,0 @@
-Examples of Drop List patching
