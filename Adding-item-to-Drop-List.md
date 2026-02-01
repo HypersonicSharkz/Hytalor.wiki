@@ -2,7 +2,7 @@ This Patch adds a small chance to get an Adamantite bar when killing a Skeleton 
 
 ```json
 {
-  "BaseAssetPath": "Drops/NPCs/Undead/Drop_Skeleton_Archer",
+  "_BaseAssetPath": "Server/Drops/NPCs/Undead/Drop_Skeleton_Archer.json",
   "Container": {
     "Containers": [
       {
@@ -28,7 +28,7 @@ This Patch adds a small chance to get an Adamantite bar when killing a Skeleton 
 Now lets say we want to add this chance when killing ANY skeleton. Instead of making a patch for every Skeleton Drop Asset, we can apply wildcards!
 ```json
 {
-  "BaseAssetPath": "Drops/NPCs/Undead/*Skeleton*",
+  "_BaseAssetPath": "Server/Drops/NPCs/Undead/*Skeleton*.json",
   "Container": {
     "Containers": [
       {
@@ -51,4 +51,4 @@ Now lets say we want to add this chance when killing ANY skeleton. Instead of ma
 }
 ```
 
-`Drops/NPCs/Undead/*Skeleton*` means it will apply to any asset inside Drops/NPCs/Undead which contains the substring `Skeleton`, so in practice, every single skeleton type.
+`Server/Drops/NPCs/Undead/*Skeleton*` means it will apply to any asset inside Drops/NPCs/Undead which contains the substring `Skeleton`, so in practice, every single skeleton type.
