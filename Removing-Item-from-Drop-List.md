@@ -47,7 +47,7 @@ The Patch would then look like this:
 
 ```json
 {
-  "BaseAssetPath": "Drops/NPCs/Undead/Drop_Skeleton_Archer",
+  "_BaseAssetPath": "Server/Drops/NPCs/Undead/Drop_Skeleton_Archer.json",
   "$.Container.Containers": [
     {
       "_op": "remove",
