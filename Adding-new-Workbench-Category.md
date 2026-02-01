@@ -3,7 +3,7 @@ Make sure Id is unique, and Icon & Name are valid
 
 ```json
 {
-  "BaseAssetPath": "Item/Items/Bench/Bench_Arcane",
+  "BaseAssetPath": "Server/Item/Items/Bench/Bench_Arcane.json",
   "BlockType": {
     "Bench": {
       "Categories": [
