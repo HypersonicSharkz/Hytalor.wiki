@@ -5,3 +5,4 @@
 * [Adding new Category](https://github.com/HypersonicSharkz/Hytalor/wiki/Adding-new-Workbench-Category)
 
 ### Shops
+* [Adding new Trades](https://github.com/HypersonicSharkz/Hytalor/wiki/Adding-items-to-BarterShop)
