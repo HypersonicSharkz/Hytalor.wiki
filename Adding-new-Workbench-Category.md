@@ -1,4 +1,4 @@
-This example adds a new category at the beginning of the Arcane Bench categories.
+This example adds two new categories, one at the beginning, and the other at the end of the Arcane Bench categories. \
 Make sure Id is unique, and Icon & Name are valid
 
 ```json
@@ -13,6 +13,12 @@ Make sure Id is unique, and Icon & Name are valid
           "Id": "Custom_Category",
           "Icon": "Icons/CraftingCategories/Arcane/CustomIcon.png",
           "Name": "server.benchCategories.customCategory"
+        },
+        {
+          "_op": "addAfter",
+          "Id": "Custom_Category2",
+          "Icon": "Icons/CraftingCategories/Arcane/CustomIcon2.png",
+          "Name": "server.benchCategories.customCategory2"
         }
       ]
     }
